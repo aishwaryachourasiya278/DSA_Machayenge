@@ -1,0 +1,6 @@
+7
+Inside doubleByValue: 10
+After doubleByValue, a = 5
+Inside doubleByReference: 10
+After doubleByReference, b = 10
+After modifyArray: 11 12 13 14 15 
