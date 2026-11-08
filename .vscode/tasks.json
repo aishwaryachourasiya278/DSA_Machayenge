@@ -8,7 +8,7 @@
             "args": [
                 "-std=c++17",
                 "-o",
-                "${fileBasenameNoExtension}",
+                "${fileDirname}/${fileBasenameNoExtension}",
                 "${file}"
             ],
             "group": {
@@ -19,7 +19,7 @@
         {
             "label": "compile and run",
             "type": "shell",
-            "command": "g++ -std=c++17 -o ${fileBasenameNoExtension} ${file} && ./${fileBasenameNoExtension} < input.txt > output.txt",
+            "command": "g++ -std=c++17 -o \"${fileDirname}/${fileBasenameNoExtension}\" \"${file}\" && \"${fileDirname}/${fileBasenameNoExtension}\" < \"${workspaceFolder}/.vscode/input.txt\" > \"${workspaceFolder}/.vscode/output.txt\"",
             "group": {
                 "kind": "build",
                 "isDefault": true
