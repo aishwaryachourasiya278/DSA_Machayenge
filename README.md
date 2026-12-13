@@ -6,9 +6,14 @@ For my long term growth I promise myself to contribute to this repo daily. This 
 ## Array
 |  |
 | ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/aishwaryachourasiya278/DSA_Machayenge/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/aishwaryachourasiya278/DSA_Machayenge/tree/master/0136-single-number) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0136-single-number](https://github.com/aishwaryachourasiya278/DSA_Machayenge/tree/master/0136-single-number) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/aishwaryachourasiya278/DSA_Machayenge/tree/master/0121-best-time-to-buy-and-sell-stock) |
 <!---LeetCode Topics End-->
